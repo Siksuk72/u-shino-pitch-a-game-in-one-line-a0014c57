@@ -1,0 +1,1 @@
+{"description":"Pitch a Game in One Line — BAGGAGE CLAIM: a time-reversed airport lost-property desk game, pitched in one line.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"u-shino-pitch-a-game-in-one-line-a0014c57","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
